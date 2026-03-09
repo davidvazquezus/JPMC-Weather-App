@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.weather.app-mergeDebugResources-61:/values-v31/values-v31.xml",
+            "map": [
+                {
+                    "source": "/Users/admin/.gradle/caches/transforms-3/50cd6d0710b60b65692b3309e5335456/transformed/core-splashscreen-1.0.1/res/values-v31/values-v31.xml",
+                    "from": {
+                        "startLines": "2,9",
+                        "startColumns": "4,4",
+                        "startOffsets": "55,473",
+                        "endLines": "8,13",
+                        "endColumns": "12,12",
+                        "endOffsets": "468,697"
+                    }
+                }
+            ]
+        }
+    ]
+}

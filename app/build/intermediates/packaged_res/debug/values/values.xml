@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Weather</string>
+    <string name="error_city_not_found">City not found. Please check the spelling.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_no_internet">No internet connection. Please check your network.</string>
+    <string name="label_cloudiness">Cloudiness</string>
+    <string name="label_feels_like">Feels Like</string>
+    <string name="label_humidity">Humidity</string>
+    <string name="label_pressure">Pressure</string>
+    <string name="label_visibility">Visibility</string>
+    <string name="label_wind">Wind</string>
+    <string name="search_hint">Enter city name…</string>
+    <string name="use_location">Use current location</string>
+    <style name="Theme.WeatherApp" parent="android:Theme.Material.Light.NoActionBar"/>
+    <style name="Theme.WeatherApp.SplashScreen" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#1976D2</item>
+        <item name="postSplashScreenTheme">@style/Theme.WeatherApp</item>
+    </style>
+</resources>

@@ -1,0 +1,16 @@
+R_DEF: Internal format may change without notice
+local
+string app_name
+string error_city_not_found
+string error_generic
+string error_no_internet
+string label_cloudiness
+string label_feels_like
+string label_humidity
+string label_pressure
+string label_visibility
+string label_wind
+string search_hint
+string use_location
+style Theme.WeatherApp
+style Theme.WeatherApp.SplashScreen
